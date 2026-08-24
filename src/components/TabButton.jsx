@@ -1,5 +1,6 @@
-export default function TabButton({children}) {
+export default function TabButton({ children , onSelect}) {
+  console.log("button excuted")
   return (
-    <button>{children}</button>
+    <li><button onClick={onSelect}>{children}</button></li>
   )
 }
