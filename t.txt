@@ -1,0 +1,14 @@
+dynamic values
+images
+props
+use dynamic values as props
+spread props
+props destructuring
+children
+
+
+events , event listener and onClick 
+passing functions as props prfered to start with on like onSelect, onClick, onChange
+passing custom arguments to event handlers pass arrow function
+variables not updating the UI
+state and useState (react hook) called only inside functional components or other hooks and at the top level of the component
