@@ -12,3 +12,9 @@ passing functions as props prfered to start with on like onSelect, onClick, onCh
 passing custom arguments to event handlers pass arrow function
 variables not updating the UI
 state and useState (react hook) called only inside functional components or other hooks and at the top level of the component
+
+
+use actual data from data.js 
+rendering content conditionaly 3 ways !some?</>:null !some?</>:</> , && , variable
+dynamic styling
+outputting list data dynamically using map
